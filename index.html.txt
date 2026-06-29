@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Token</title>
+</head>
+<body style="text-align:center;font-family:Arial;">
+  <h1>My BEP20 Token</h1>
+  <img src="https://raw.githubusercontent.com/mahdimahdifx/token-logo/main/tether-usdt-logo.png" width="200"/>
+  <p>Official Token on BNB Chain</p>
+</body>
+</html>
